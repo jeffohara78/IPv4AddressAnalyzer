@@ -1,0 +1,14 @@
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\obj\Debug\net8.0\IPv4AddressAnalyzer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\obj\Debug\net8.0\IPv4AddressAnalyzer.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\obj\Debug\net8.0\IPv4AddressAnalyzer.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\obj\Debug\net8.0\IPv4AddressAnalyzer.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\bin\Debug\net8.0\IPv4AddressAnalyzer.exe
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\bin\Debug\net8.0\IPv4AddressAnalyzer.deps.json
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\bin\Debug\net8.0\IPv4AddressAnalyzer.runtimeconfig.json
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\bin\Debug\net8.0\IPv4AddressAnalyzer.dll
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\bin\Debug\net8.0\IPv4AddressAnalyzer.pdb
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\obj\Debug\net8.0\IPv4AddressAnalyzer.dll
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\obj\Debug\net8.0\refint\IPv4AddressAnalyzer.dll
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\obj\Debug\net8.0\IPv4AddressAnalyzer.pdb
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\obj\Debug\net8.0\IPv4AddressAnalyzer.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\IPv4AddressAnalyzer\IPv4AddressAnalyzer\obj\Debug\net8.0\ref\IPv4AddressAnalyzer.dll
